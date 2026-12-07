@@ -1,13 +1,12 @@
-### One conversation in Grok Bot. A whole system behind it.
+### Multi-agent orchestration - done practically with Grok Bot. 
+I lead customer experience and AI transformation, and I run my own AI crew as one working system manages my personal life and my side husstle.
 
-I lead customer experience and AI transformation, and I run my own AI crew as one working system.
+**Grok Bot is the front end:** a crew of 11 AI agents I engage. They plan the work, route it and approve it.  My health and pickleball passions are managed and I build three products that are in stealth.
 
-**Grok Bot is the front end:** a crew of 11 AI agents I talk to. They plan the work, route it and approve it. Ops agents take their names from the original Star Trek crew; the others each own a product. Three products are in stealth.
-
-**How one request moves through it**
+**How orchestration happens*
 
 ```
-Ask in Grok Bot ─▶ Signed task ─▶ Graph check ─▶ Build ─▶ Test ─▶ Review ─▶ Ship, or my typed yes
+Direct Grok Bot ─▶ Signed task ─▶ Graph check ─▶ Build ─▶ Test ─▶ Review ─▶ Ship, or my approval
       ▲                                                                              │
       └──────────────────────────── Learn: lessons → rules, repeat work → skills ◀───┘
 ```
