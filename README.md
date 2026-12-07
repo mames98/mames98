@@ -1,7 +1,23 @@
-I direct a crew of 11 Grok Bot agents. Ops roles take their names from the original Star Trek crew; other agents own the products I build, still in stealth.
+### One conversation in Grok Bot. A whole system behind it.
 
-There's a written charter. Routine changes ship after tests and review, but spending, DNS, deletes and outside messages need my typed yes, and a risky action has to cite a real approval on a ledger.
+I lead customer experience and AI transformation, and I run my own AI crew as one working system.
 
-Grok Bot plans. Claude Code builds. They trade work through a mailbox on an always-on Mac, and owners review Claude's work before it ships.
+**Grok Bot is the front end:** a crew of 11 AI agents I talk to. They plan the work, route it and approve it. Ops agents take their names from the original Star Trek crew; the others each own a product. Three products are in stealth.
 
-Public work lives in [project-governance-kit](https://github.com/mames98/project-governance-kit), a portable governance template for AI-built projects. Site: [matthewames.ca](https://matthewames.ca)
+**How one request moves through it**
+
+```
+Ask in Grok Bot ─▶ Signed task ─▶ Graph check ─▶ Build ─▶ Test ─▶ Review ─▶ Ship, or my typed yes
+      ▲                                                                              │
+      └──────────────────────────── Learn: lessons → rules, repeat work → skills ◀───┘
+```
+
+- **Bridge:** a signed mailbox carries each task from Grok Bot to Claude Code on an always-on Mac.
+- **Memory:** a shared knowledge graph of the code and the crew's memory, checked before every Claude task, hundreds of times a month.
+- **Rules:** lessons become standing rules once I approve them, and drift checks confirm the crew still follows them.
+- **Watchers:** quiet until something is real. CI triage filters flaky tests and hands Claude one fix; health checks watch the rest.
+- **Skills:** a daily learning loop turns repeated work into skills. There are dozens now.
+- **Review:** the owning agent reviews every change, and a second model checks the big calls.
+- **Charter:** routine work ships after tests. Spending, DNS, deletes and outside messages need my typed yes, cited on an approval ledger.
+
+See it animated at [matthewames.ca](https://matthewames.ca/#crew).
